@@ -52,12 +52,6 @@ I enjoy learning new concepts, solving programming problems, exploring different
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
-**Data Science & Python Libraries**
-
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557c?style=for-the-badge&logo=python&logoColor=white)
-
 **Database**
 
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
@@ -67,7 +61,6 @@ I enjoy learning new concepts, solving programming problems, exploring different
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
 
 ---
 
@@ -98,11 +91,7 @@ I am continuously working on improving my development skills and exploring new p
 |---|---|
 | Programming | Python, Java, C++ |
 | Problem Solving | Data Structures & Algorithms |
-| Web Development | HTML, CSS, JavaScript |
-| Data Science | NumPy, Pandas, Matplotlib |
-| Database | SQL, MySQL |
-| Software Development | Programming Fundamentals |
-| Artificial Intelligence | Machine Learning Fundamentals |
+| Web Development | HTML, CSS, JavaScript
 
 ---
 
